@@ -1,0 +1,87 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum OrderStatus {
+  created
+  paid
+  failed
+  refunded
+}
+
+enum OrderTier {
+  early_bird
+  standard
+}
+
+enum Currency {
+  INR
+}
+
+model Order {
+  id                  String         @id @default(cuid())
+  email               String
+  name                String
+  amountPaise         Int
+  currency            Currency       @default(INR)
+  tier                OrderTier
+  releaseVersion      String
+  razorpayOrderId     String         @unique
+  razorpayPaymentId   String?        @unique
+  status              OrderStatus    @default(created)
+  buyerIpHash         String?
+  totalDownloads      Int            @default(0)
+  maxLifetimeDownloads Int           @default(5)
+  createdAt           DateTime       @default(now())
+  paidAt              DateTime?
+  downloadTokens      DownloadToken[]
+  resendOtps          ResendOtp[]
+
+  @@index([email, status])
+  @@index([status, tier])
+}
+
+model DownloadToken {
+  id              String    @id @default(cuid())
+  orderId         String
+  order           Order     @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  tokenHash       String    @unique
+  expiresAt       DateTime
+  downloadCount   Int       @default(0)
+  maxDownloads    Int       @default(3)
+  revoked         Boolean   @default(false)
+  lastDownloadedAt DateTime?
+  createdAt       DateTime  @default(now())
+
+  @@index([orderId])
+  @@index([expiresAt])
+}
+
+model ResendOtp {
+  id        String   @id @default(cuid())
+  orderId   String
+  order     Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  codeHash  String
+  expiresAt DateTime
+  attempts  Int      @default(0)
+  consumed  Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  @@index([orderId, expiresAt])
+}
+
+model Release {
+  id             String   @id @default(cuid())
+  version        String   @unique
+  storageKey     String
+  sha256Checksum String
+  sizeBytes      Int
+  changelog      Text
+  isCurrent      Boolean  @default(false)
+  createdAt      DateTime @default(now())
+}
