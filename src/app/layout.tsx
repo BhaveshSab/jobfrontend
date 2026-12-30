@@ -9,23 +9,22 @@ import "@fontsource/jetbrains-mono/latin-600.css";
 import "./globals.css";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
-import { siteConfig } from "@/config/site";
 
-const description = `Telegram-controlled local outreach with Gmail Drafts, automatic local Chrome connection requests, reviewed referral DM drafts, and reply-safe follow-ups. One-time ${siteConfig.earlyBirdPrice}.`;
-const socialTitle = `${siteConfig.name} — Run your own outreach pipeline · ${siteConfig.earlyBirdPrice}`;
+const title = "JobAuto — Local Python + Telegram Job Outreach Tool";
+const description = "Local outreach pipeline with research-backed Gmail Drafts, alumni-first LinkedIn referrals, reviewed DM drafts, and semi-manual form autofill.";
 
 export const metadata: Metadata = {
-  title: { default: `${siteConfig.name} — Local job discovery & outreach pipeline · ${siteConfig.earlyBirdPrice}`, template: `%s · ${siteConfig.name}` },
+  title: { default: title, template: "%s · JobAuto" },
   description,
   metadataBase: new URL(process.env.APP_BASE_URL || "http://localhost:3000"),
   openGraph: {
-    title: socialTitle,
+    title,
     description,
     type: "website",
   },
   twitter: {
     card: "summary",
-    title: socialTitle,
+    title,
     description,
   },
 };

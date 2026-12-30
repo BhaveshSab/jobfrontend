@@ -95,14 +95,8 @@ const capabilities = [
 const productStructuredData = {
   "@context": "https://schema.org",
   "@type": "Product",
-  name: siteConfig.name,
-  description: "Local job discovery with automatic connection requests and reviewed email and referral DM drafts.",
-  offers: {
-    "@type": "Offer",
-    price: siteConfig.earlyBirdPrice.replace("₹", ""),
-    priceCurrency: "INR",
-    availability: "https://schema.org/InStock",
-  },
+  name: "JobAuto",
+  description: "Local outreach pipeline with research-backed Gmail Drafts, alumni-first LinkedIn referrals, reviewed DM drafts, and semi-manual form autofill.",
 };
 const productJsonLd = JSON.stringify(productStructuredData).replace(/</g, "\\u003c");
 
