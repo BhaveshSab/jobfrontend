@@ -26,7 +26,7 @@ const features = [
     large: true,
     eyebrow: "LINKEDIN REFERRALS + LOCAL REVIEW",
     title: "Connect With Senior Engineers & Review Every DM",
-    copy: "Pass any job URL or Job ID. JobAuto locates senior engineers, runs a dry-run preview, and queues paced connection requests inside your own Chrome window. Existing 1st-degree connections get personalized DM drafts in your local review dashboard, ready for Copy & Open.",
+    copy: "Pass any job URL or Job ID. JobAuto locates senior engineers, runs a dry-run preview, and queues connection notes for manual review inside your own Chrome window. Existing 1st-degree connections get personalized DM drafts in your local review dashboard, ready for Copy & Open.",
     tags: ["Senior engineers first", "Job ID targeting", "Dry-run mode", "Local dashboard"],
     commands: ["/refer", "/refer go", "/referral", "/ref-sync", "/dashboard"],
   },

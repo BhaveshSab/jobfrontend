@@ -32,8 +32,8 @@ const groups = [
     title: "LinkedIn Referrals & Dashboard",
     items: [
       { command: "/refer <job-url> [count]", description: "Run a dry-run referral preview with senior engineers prioritized." },
-      { command: "/refer go <job-url> [count]", description: "Queue paced connection requests within your chosen limit and prepare local DM drafts for review." },
-      { command: "/referral <count> <career-url>", description: "Connection-request-only alias: /referal; no automatic DM sending." },
+      { command: "/refer go <job-url> [count]", description: "Queue connection notes for manual review within your chosen limit and prepare local DM drafts." },
+      { command: "/referral <count> <career-url>", description: "Connection-note review only: /referal; no automatic requests or DM sending." },
       { command: "/ref-sync [count]", description: "Sync the local referral queue and refresh request status." },
       { command: "/dashboard", description: "Open the local review dashboard at 127.0.0.1:8765/dm-review." },
     ],

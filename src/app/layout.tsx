@@ -11,14 +11,22 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { siteConfig } from "@/config/site";
 
+const description = `Telegram-controlled local outreach with Gmail Drafts, visible-browser autofill, reviewed referrals, and reply-safe follow-ups. One-time ${siteConfig.earlyBirdPrice}.`;
+const socialTitle = `${siteConfig.name} — Run your own outreach pipeline · ${siteConfig.earlyBirdPrice}`;
+
 export const metadata: Metadata = {
-  title: { default: `${siteConfig.name} — Local job discovery & outreach pipeline`, template: `%s · ${siteConfig.name}` },
-  description: "Telegram-controlled local outreach with Gmail Drafts, visible-browser autofill, paced referrals, and reply-safe follow-ups. One-time ₹300.",
+  title: { default: `${siteConfig.name} — Local job discovery & outreach pipeline · ${siteConfig.earlyBirdPrice}`, template: `%s · ${siteConfig.name}` },
+  description,
   metadataBase: new URL(process.env.APP_BASE_URL || "http://localhost:3000"),
   openGraph: {
-    title: `${siteConfig.name} — Run your own outreach pipeline`,
-    description: "Telegram link drops, Gmail drafts, visible-browser autofill, local referrals, and reply-safe follow-ups. Built for your laptop.",
+    title: socialTitle,
+    description,
     type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: socialTitle,
+    description,
   },
 };
 

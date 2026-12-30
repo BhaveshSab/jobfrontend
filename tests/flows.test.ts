@@ -16,7 +16,7 @@ async function paidOrder(razorpayOrderId = "order_flow_test") {
   await createOrderRecord({
     name: "Flow Tester",
     email: "flow@example.com",
-    amountPaise: 30000,
+    amountPaise: 39900,
     tier: "early_bird",
     releaseVersion: "v1.0.0",
     razorpayOrderId,

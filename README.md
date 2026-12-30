@@ -1,6 +1,6 @@
 # jobautomation storefront
 
-A production-oriented Next.js storefront for **jobautomation**, a local, BYOK job-discovery, email-verification, and human-reviewed outreach pipeline. The site sells one-time access for **₹300 Early Bird** (first 50 paid orders) and **₹499 standard**, with Razorpay UPI/cards/netbanking, gated private downloads, recovery, and an authenticated admin console.
+A production-oriented Next.js storefront for **jobautomation**, a local, BYOK job-discovery, email-verification, and human-reviewed outreach pipeline. The site sells one-time access for **₹399 Early Bird** (first 50 paid orders) and **₹499 standard**, with Razorpay UPI/cards/netbanking, gated private downloads, recovery, and an authenticated admin console.
 
 ## Run locally / mock mode
 

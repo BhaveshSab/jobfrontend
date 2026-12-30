@@ -6,8 +6,16 @@ export const faqItems = [
     a: "No. Initial emails always go to Gmail Drafts for your nightly review, with your resume attached when requested. /fill stops before Submit, and /dm-review never sends DMs automatically—you click Copy & Open. Only optional Day 4/10 follow-ups auto-send after reply, bounce, and out-of-office checks; adjust them with FOLLOWUP_DAY_1 and FOLLOWUP_DAY_2.",
   },
   {
+    q: "Does it spam every recruiter or read private code?",
+    a: "No. Signal and role-fit scoring narrow the leads, only public accessible artifacts are researched, and MX plus verifier-waterfall checks run before drafting. Invalid or risky addresses are skipped, and private repos or paywalled articles are not read. Initial emails stay in Gmail Drafts for your review.",
+  },
+  {
+    q: "Does it automatically send LinkedIn connection requests or DMs?",
+    a: "No. Referral candidates, connection notes, and DMs are selected or queued in the local /dm-review dashboard. You click Copy & Open and send manually; /fill also stops before Submit.",
+  },
+  {
     q: "Is the LinkedIn referral feature safe?",
-    a: "It has guardrails, not a guarantee. It runs inside your own logged-in local Chrome window—not on a cloud bot—with human-like pauses, dry-run preview (/refer), and conservative user-set count limits. LinkedIn's User Agreement restricts automated actions, so use conservative counts at your own discretion and accept responsibility for compliance.",
+    a: "It has guardrails, not a guarantee. The review flow uses your own logged-in local Chrome window—not a cloud bot—with dry-run preview (/refer) and conservative user-set limits. Connection notes and DMs are reviewed through /dm-review and sent manually with Copy & Open. LinkedIn's User Agreement restricts automated actions, so use conservative counts at your own discretion and accept responsibility for compliance.",
   },
   {
     q: "What runs on Windows vs. Mac for Chrome referrals?",
