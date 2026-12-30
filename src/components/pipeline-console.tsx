@@ -26,10 +26,10 @@ export function PipelineConsole() {
         <div className="grid grid-cols-3 border-t border-line bg-obsidian/60">
           <div className="border-r border-line p-3 sm:p-4"><p className="font-mono text-[9px] uppercase tracking-wider text-zinc-500">Initial email</p><p className="mt-1 font-mono text-xs text-ink">Gmail Drafts</p></div>
           <div className="border-r border-line p-3 sm:p-4"><p className="font-mono text-[9px] uppercase tracking-wider text-zinc-500">Follow-ups</p><p className="mt-1 font-mono text-xs text-emerald">Day 4 / 10</p></div>
-          <div className="p-3 sm:p-4"><p className="font-mono text-[9px] uppercase tracking-wider text-zinc-500">Referrals</p><p className="mt-1 flex items-center gap-1 font-mono text-xs text-ink"><Mail size={11} className="text-amber" />Your Chrome</p></div>
+          <div className="p-3 sm:p-4"><p className="font-mono text-[9px] uppercase tracking-wider text-zinc-500">Referrals</p><p className="mt-1 flex items-center gap-1 font-mono text-xs text-ink"><Mail size={11} className="text-amber" />Auto-connect</p></div>
         </div>
       </div>
-      <div className="mt-5 flex flex-wrap items-center justify-between gap-2 px-1 font-mono text-[10px] text-zinc-500"><span>windows · mac · local chrome</span><span className="text-emerald">● human review required</span></div>
+      <div className="mt-5 flex flex-wrap items-center justify-between gap-2 px-1 font-mono text-[10px] text-zinc-500"><span>windows · mac · local chrome</span><span className="text-emerald">● auto-connect · DMs + emails reviewed</span></div>
     </div>
   );
 }

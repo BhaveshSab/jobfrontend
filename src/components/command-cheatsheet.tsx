@@ -16,10 +16,10 @@ const groups = [
   {
     title: "Daily Outreach & Drafts",
     items: [
-      { command: "/run", description: "Start the daily startup outreach batch and save initial emails to Gmail Drafts." },
-      { command: "/today", description: "See the daily digest with the reason each company was picked." },
+      { command: "/run", description: "Read public posts, blogs, changelogs, and public GitHub repos/code before saving initial emails to Gmail Drafts." },
+      { command: "/today", description: "See the daily digest with each company's pick reason and public sources read." },
       { command: "/list", description: "List the current outreach batch and its one-line receipt status." },
-      { command: "/hr <profile-url or bio>", description: "Research a recruiter or founder and save a tailored email to Gmail Drafts." },
+      { command: "/hr <profile-url or bio>", description: "Research public profile, posts, blogs, changelogs, and public GitHub code; save a tailored email to Gmail Drafts." },
     ],
   },
   {
@@ -31,11 +31,11 @@ const groups = [
   {
     title: "LinkedIn Referrals & Dashboard",
     items: [
-      { command: "/refer <job-url> [count]", description: "Run a dry-run referral preview with senior engineers prioritized." },
-      { command: "/refer go <job-url> [count]", description: "Queue paced connection requests within your chosen limit and prepare local DM drafts for review." },
-      { command: "/referral <count> <career-url>", description: "Connection-request-only alias: /referal; no automatic DM sending." },
-      { command: "/ref-sync [count]", description: "Sync the local referral queue and refresh request status." },
-      { command: "/dashboard", description: "Open the local review dashboard at 127.0.0.1:8765/dm-review." },
+      { command: "/refer <job-url> [count]", description: "Preview an alumni-first referral run with recent activity checks." },
+      { command: "/refer go <job-url> [count]", description: "Send alumni-first connection requests automatically via local Chrome and queue referral DM drafts in /dm-review." },
+      { command: "/referral <count> <career-url>", description: "Connection requests only: alumni-first ranking and recent activity checks, then automatic requests via local Chrome." },
+      { command: "/ref-sync [count]", description: "Sync local referral status and refresh request and DM draft status." },
+      { command: "/dashboard", description: "Open local /dm-review for referral DM drafts at 127.0.0.1:8765/dm-review." },
     ],
   },
 ] as const;

@@ -7,7 +7,7 @@ async function loadWebhook() {
   const order = await store.createOrderRecord({
     name: "Webhook Tester",
     email: "webhook@example.com",
-    amountPaise: 30000,
+    amountPaise: 39900,
     tier: "early_bird",
     releaseVersion: "v1.0.0",
     razorpayOrderId: "order_webhook_route",

@@ -15,7 +15,7 @@ const envKeys = ["RELEASE_STORAGE_MODE", "BLOB_READ_WRITE_TOKEN", "BLOB_STORE_ID
 const originalEnv = new Map(envKeys.map((key) => [key, process.env[key]]));
 
 async function makePaidOrder(id: string) {
-  await createOrderRecord({ name: "Download Tester", email: "download@example.com", amountPaise: 30000, tier: "early_bird", releaseVersion: "v1.0.0", razorpayOrderId: id });
+  await createOrderRecord({ name: "Download Tester", email: "download@example.com", amountPaise: 39900, tier: "early_bird", releaseVersion: "v1.0.0", razorpayOrderId: id });
   const result = await fulfillOrderRecord({ razorpayOrderId: id, razorpayPaymentId: `pay_${id}` });
   if (!result.tokenRaw) throw new Error("Expected raw token");
   return result.tokenRaw;

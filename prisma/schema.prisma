@@ -81,7 +81,7 @@ model Release {
   storageKey     String
   sha256Checksum String
   sizeBytes      Int
-  changelog      Text
+  changelog      String
   isCurrent      Boolean  @default(false)
   createdAt      DateTime @default(now())
 }

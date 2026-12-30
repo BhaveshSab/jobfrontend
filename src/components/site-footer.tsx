@@ -9,7 +9,7 @@ export function SiteFooter() {
         <div className="grid gap-8 md:grid-cols-[1.4fr_1fr_1fr]">
           <div>
             <Link href="/" className="font-mono text-sm font-semibold text-ink">{siteConfig.name}<span className="text-amber">_</span></Link>
-            <p className="mt-3 max-w-sm text-sm leading-6 text-muted">Local-first job discovery and human-reviewed outreach. Built by {siteConfig.creator}.</p>
+            <p className="mt-3 max-w-sm text-sm leading-6 text-muted">Local-first job discovery with automatic connection requests and reviewed email and referral DM drafts. Built by {siteConfig.creator}.</p>
             <div className="mt-5 flex flex-wrap gap-4 text-xs">
               <a href={siteConfig.portfolio} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-muted hover:text-ink">Portfolio <ArrowUpRight size={12} /></a>
               <a href={siteConfig.github} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-muted hover:text-ink"><Github size={13} /> GitHub</a>

@@ -14,7 +14,7 @@ describe("POST /api/recover/request", () => {
   beforeEach(() => resetMemoryStoreForTests());
 
   it("returns the same generic response for known and unknown emails", async () => {
-    await createOrderRecord({ name: "Known Buyer", email: "known@example.com", amountPaise: 30000, tier: "early_bird", releaseVersion: "v1.0.0", razorpayOrderId: "order_known_recovery" });
+    await createOrderRecord({ name: "Known Buyer", email: "known@example.com", amountPaise: 39900, tier: "early_bird", releaseVersion: "v1.0.0", razorpayOrderId: "order_known_recovery" });
     await fulfillOrderRecord({ razorpayOrderId: "order_known_recovery", razorpayPaymentId: "pay_known_recovery" });
     const known = await POST(request("known@example.com", "203.0.113.10"));
     const unknown = await POST(request("unknown@example.com", "203.0.113.11"));

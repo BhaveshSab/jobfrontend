@@ -1,8 +1,8 @@
 import { siteConfig } from "@/config/site";
 import type { OrderTier, PricingInfo } from "@/lib/types";
 
-export const EARLY_BIRD_PAISE = 30_000;
-export const STANDARD_PAISE = 49_900;
+export const EARLY_BIRD_PAISE = siteConfig.earlyBirdPricePaise;
+export const STANDARD_PAISE = siteConfig.standardPricePaise;
 
 /** Pure pricing policy: order #51 and later always use the standard price. */
 export function resolvePricing(paidEarlyBirdCount: number): Pick<PricingInfo, "amountPaise" | "tier" | "slotsRemaining"> {

@@ -11,7 +11,7 @@ const included = [
   "Telegram bot interface (10+ commands & link drops)",
   "Full downloadable source code zip",
   "Visible-browser form autofill",
-  "LinkedIn referral workflow + local /dm-review dashboard",
+  "Alumni-first auto-connect + local /dm-review DM drafts",
   "Automatic Day 4 & Day 10 reply-safe follow-ups",
   "start-jobauto-chrome.bat launcher",
   "setup.bat / setup.sh quickstart",
@@ -35,7 +35,7 @@ export function PricingCard() {
       <div className="p-6 sm:p-8">
         <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-zinc-500">What is included</p>
         <ul className="mt-5 space-y-3">{included.map((item) => <li key={item} className="flex items-start gap-3 text-sm leading-6 text-zinc-300"><Check size={15} className="mt-1 shrink-0 text-emerald" />{item}</li>)}</ul>
-        <p className="mt-6 border-t border-line pt-4 text-xs leading-5 text-muted">Telegram control · Gmail Drafts · local Chrome · referral review</p>
+        <p className="mt-6 border-t border-line pt-4 text-xs leading-5 text-muted">Telegram control · Gmail Drafts · local Chrome · auto-connect + DM review</p>
       </div>
     </div>
   );

@@ -13,7 +13,7 @@ describe("POST /api/checkout/create-order", () => {
     }));
     expect(response.status).toBe(200);
     const data = await response.json();
-    expect(data.amountPaise).toBe(30000);
+    expect(data.amountPaise).toBe(39900);
     expect(data.mock).toBe(true);
   });
 });

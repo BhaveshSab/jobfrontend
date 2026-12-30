@@ -3,11 +3,19 @@ import { Plus } from "lucide-react";
 export const faqItems = [
   {
     q: "Will it send cold emails or LinkedIn DMs without my permission?",
-    a: "No. Initial emails always go to Gmail Drafts for your nightly review, with your resume attached when requested. /fill stops before Submit, and /dm-review never sends DMs automatically—you click Copy & Open. Only optional Day 4/10 follow-ups auto-send after reply, bounce, and out-of-office checks; adjust them with FOLLOWUP_DAY_1 and FOLLOWUP_DAY_2.",
+    a: "No. Initial emails always go to Gmail Drafts for your nightly review, with your resume attached when requested. /fill stops before Submit, and referral DM drafts queue in /dm-review for your Copy & Open review—they are not sent automatically. Connection requests are different: JobAuto prioritizes college alumni, checks recent activity/posts, and sends personalized requests automatically through your logged-in local Chrome. Only optional Day 4/10 follow-ups auto-send after reply, bounce, and out-of-office checks; adjust them with FOLLOWUP_DAY_1 and FOLLOWUP_DAY_2.",
+  },
+  {
+    q: "Does it spam every recruiter or read private code?",
+    a: "No. JobAuto reads public posts, blogs, changelogs, and public GitHub repos/code before drafting. It does not read private code or paywalled articles. Signal and role-fit scoring narrow the leads, and MX plus verifier-waterfall checks run before drafting. Invalid or risky addresses are skipped. Initial emails stay in Gmail Drafts for your review.",
+  },
+  {
+    q: "Does it automatically send LinkedIn connection requests or DMs?",
+    a: "Connection requests: yes. JobAuto ranks college alumni first, checks recent activity/posts, and sends personalized connection requests automatically through your logged-in local Chrome. Referral DMs: drafts are queued in /dm-review for your Copy & Open review and are not sent automatically. /fill also stops before Submit.",
   },
   {
     q: "Is the LinkedIn referral feature safe?",
-    a: "It has guardrails, not a guarantee. It runs inside your own logged-in local Chrome window—not on a cloud bot—with human-like pauses, dry-run preview (/refer), and conservative user-set count limits. LinkedIn's User Agreement restricts automated actions, so use conservative counts at your own discretion and accept responsibility for compliance.",
+    a: "It has guardrails, not a guarantee. The flow uses your own logged-in local Chrome window—not a cloud bot—with alumni-first ranking, recent activity checks, and conservative user-set limits. Connection requests send automatically; referral DM drafts stay in /dm-review for Copy & Open review. LinkedIn's User Agreement restricts automated actions, so use conservative counts at your own discretion and accept responsibility for compliance.",
   },
   {
     q: "What runs on Windows vs. Mac for Chrome referrals?",
@@ -15,7 +23,7 @@ export const faqItems = [
   },
   {
     q: "What can I do from Telegram?",
-    a: "Drop links, job IDs, or recruiter profiles; run daily batches; fill forms; review referrals; and configure follow-ups—all from one chat.",
+    a: "Drop links, job IDs, or recruiter profiles; run daily batches; fill forms; review referral DM drafts; and configure follow-ups—all from one chat.",
   },
   {
     q: "Do I bring my own keys?",

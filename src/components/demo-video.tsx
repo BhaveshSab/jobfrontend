@@ -24,7 +24,7 @@ export function DemoVideo() {
   const isMp4 = siteConfig.demoVideoUrl.toLowerCase().endsWith(".mp4");
   return (
     <div className="relative aspect-video overflow-hidden rounded-xl border border-line bg-surface shadow-panel">
-      {embed ? <iframe className="h-full w-full" src={embed} title="jobautomation demo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen /> : isMp4 ? <video className="h-full w-full" controls preload="none" src={siteConfig.demoVideoUrl} /> : <div className="grid-background grid-fade flex h-full flex-col items-center justify-center px-6 text-center">
+      {embed ? <iframe className="h-full w-full" src={embed} title="jobautomation demo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen /> : isMp4 ? <video className="h-full w-full" controls muted={false} playsInline preload="none" poster="/images/jobauto-demo-poster.jpg" src={siteConfig.demoVideoUrl} /> : <div className="grid-background grid-fade flex h-full flex-col items-center justify-center px-6 text-center">
         <div className="flex h-14 w-14 items-center justify-center rounded-full border border-amber/40 bg-amber/10 text-amber"><Play size={22} fill="currentColor" /></div>
         <p className="mt-5 font-mono text-xs uppercase tracking-[0.18em] text-amber">interactive raw demo</p>
         <h3 className="mt-3 max-w-sm text-xl font-semibold tracking-tight text-ink">See the local workflow, not a sales reel.</h3>

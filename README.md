@@ -1,6 +1,6 @@
 # jobautomation storefront
 
-A production-oriented Next.js storefront for **jobautomation**, a local, BYOK job-discovery, email-verification, and human-reviewed outreach pipeline. The site sells one-time access for **₹300 Early Bird** (first 50 paid orders) and **₹499 standard**, with Razorpay UPI/cards/netbanking, gated private downloads, recovery, and an authenticated admin console.
+A production-oriented Next.js storefront for **jobautomation**, a local, BYOK job-discovery, email-verification, and human-reviewed outreach pipeline. The site sells one-time access for **₹399 Early Bird** (first 50 paid orders) and **₹499 standard**, with Razorpay UPI/cards/netbanking, gated private downloads, recovery, and an authenticated admin console.
 
 ## Run locally / mock mode
 
@@ -26,7 +26,7 @@ The downloadable product zip is **not** included in this repository and is never
 
 3. Restart the app. With a database configured, orders, hashed download tokens, OTPs, and release metadata use Prisma/PostgreSQL instead of memory.
 
-`npm run build` conditionally runs Prisma generation when `DATABASE_URL` is present, which also covers Vercel builds. A blank database URL skips generation so offline/local mock builds remain clean.
+`npm run build` runs Prisma generation when `DATABASE_URL` is present or during Vercel builds. Local mock builds with a blank database URL skip generation; Vercel blank-database builds use a build-only placeholder, while runtime remains in-memory mock mode.
 
 ## Private releases
 
