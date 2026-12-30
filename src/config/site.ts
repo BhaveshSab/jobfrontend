@@ -5,16 +5,12 @@
  */
 export const siteConfig = {
   name: "jobautomation",
-  creator: "Bhavesh Sabnani",
-  portfolio: "https://bhaveshsabnani.tech",
-  github: "https://github.com/BhaveshSab",
   earlyBirdPrice: "₹399",
   earlyBirdPricePaise: 39900,
   standardPrice: "₹499",
   standardPricePaise: 49900,
   earlyBirdCap: 50,
   currentVersion: "v1.0.0",
-  supportEmail: process.env.NEXT_PUBLIC_SUPPORT_EMAIL || "support@bhaveshsabnani.tech",
   topmateUrl: process.env.NEXT_PUBLIC_TOPMATE_URL || "",
   demoVideoUrl: process.env.NEXT_PUBLIC_DEMO_VIDEO_URL || "/videos/jobauto-tour.mp4",
   checkoutMode: (process.env.NEXT_PUBLIC_CHECKOUT_MODE === "topmate" ? "topmate" : "razorpay") as
