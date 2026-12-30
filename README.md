@@ -26,7 +26,7 @@ The downloadable product zip is **not** included in this repository and is never
 
 3. Restart the app. With a database configured, orders, hashed download tokens, OTPs, and release metadata use Prisma/PostgreSQL instead of memory.
 
-`npm run build` conditionally runs Prisma generation when `DATABASE_URL` is present, which also covers Vercel builds. A blank database URL skips generation so offline/local mock builds remain clean.
+`npm run build` conditionally runs Prisma generation when `DATABASE_URL` is present, which also covers Vercel builds. A blank database URL uses a build-only placeholder for Prisma Client generation; it still enables the in-memory mock adapter at runtime.
 
 ## Private releases
 
