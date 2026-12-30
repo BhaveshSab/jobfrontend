@@ -1,11 +1,20 @@
 import { spawnSync } from "node:child_process";
 
+const databaseUrl = process.env.DATABASE_URL?.trim();
+
+// Keep offline/local mock builds independent of Prisma's engine downloads.
+// Vercel still generates the client when no database URL is configured.
+if (!databaseUrl && !process.env.VERCEL) {
+  console.log("DATABASE_URL is blank; skipping Prisma Client generation for local/mock mode.");
+  process.exit(0);
+}
+
 // Prisma Client generation validates the schema and writes types without connecting.
-// Keep a blank DATABASE_URL for mock mode, but give the Prisma CLI a syntactically
-// valid build-only URL when generation is needed. The child process gets its own env.
+// Give the Prisma CLI a syntactically valid build-only URL when Vercel has no DATABASE_URL.
+// The child process gets its own env, so mock mode keeps a blank URL at runtime.
 const env = { ...process.env };
-if (!env.DATABASE_URL?.trim()) {
-  console.log("DATABASE_URL is blank; generating Prisma Client with a build-only placeholder URL.");
+if (!databaseUrl) {
+  console.log("DATABASE_URL is blank; generating Prisma Client with a build-only placeholder URL for Vercel.");
   env.DATABASE_URL = "postgresql://localhost:5432/jobautomation";
 }
 
