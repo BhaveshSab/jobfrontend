@@ -3,6 +3,9 @@
  * Private values (including PRIVATE_UPDATES_INVITE_URL and all secrets) live in
  * src/config/server.ts and are only read by server components/route handlers.
  */
+export const TELEGRAM_GROUP_URL =
+  process.env.NEXT_PUBLIC_TELEGRAM_GROUP_URL || "https://t.me/+KZ1pZgEmGAZhMWI1";
+
 export const siteConfig = {
   name: "jobautomation",
   earlyBirdPrice: "₹399",
