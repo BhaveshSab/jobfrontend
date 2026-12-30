@@ -11,7 +11,7 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { siteConfig } from "@/config/site";
 
-const description = `Telegram-controlled local outreach with Gmail Drafts, visible-browser autofill, reviewed referrals, and reply-safe follow-ups. One-time ${siteConfig.earlyBirdPrice}.`;
+const description = `Telegram-controlled local outreach with Gmail Drafts, automatic local Chrome connection requests, reviewed referral DM drafts, and reply-safe follow-ups. One-time ${siteConfig.earlyBirdPrice}.`;
 const socialTitle = `${siteConfig.name} — Run your own outreach pipeline · ${siteConfig.earlyBirdPrice}`;
 
 export const metadata: Metadata = {

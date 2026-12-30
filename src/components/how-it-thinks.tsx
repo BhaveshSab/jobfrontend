@@ -40,9 +40,9 @@ const panels = [
   {
     number: "02",
     icon: Users,
-    eyebrow: "WHO GETS A DM",
+    eyebrow: "WHO GETS CONNECTION REQUESTS",
     title: "LinkedIn Connection & Referral Selection",
-    summary: <>Use the buyer&apos;s logged-in Chrome window through <code className={codeClass}>start-jobauto-chrome</code> to prepare relevant, reviewable outreach—not random employees.</>,
+    summary: <>Rank relevant profiles in the buyer&apos;s logged-in Chrome window through <code className={codeClass}>start-jobauto-chrome</code>: prioritize college alumni, check recent activity, and send personalized connection requests automatically—not random employees.</>,
     points: [
       {
         title: "Relevant Team & Role Filtering",
@@ -54,11 +54,11 @@ const panels = [
       },
       {
         title: "Recent Activity & Post Signals",
-        body: <>Use visible recent posts and activity cues to prioritize active profiles and weave relevant public context into connection or DM drafts instead of sending the same template to inactive accounts.</>,
+        body: <>Use recent public posts and activity cues to prioritize active profiles, skip inactive accounts, and personalize automatic connection requests. Referral DM drafts remain queued in <code className={codeClass}>/dm-review</code>.</>,
       },
       {
-        title: "Human-in-the-Loop Safety",
-        body: <>Queue tailored connection notes within LinkedIn&apos;s 300-character limit and referral DMs with Role, Job ID, fit blurb, and resume link in local <code className={codeClass}>127.0.0.1:8765/dm-review</code>. You click <strong className="text-ink">Copy &amp; Open</strong> and send manually—zero automated bot DMs.</>,
+        title: "Automatic Requests + Human DM Review",
+        body: <>Send personalized connection requests automatically through the buyer&apos;s logged-in local Chrome after alumni-first ranking and recent activity checks. Keep referral DM drafts with Role, Job ID, fit blurb, and resume link in local <code className={codeClass}>127.0.0.1:8765/dm-review</code> for <strong className="text-ink">Copy &amp; Open</strong> review; referral DMs are not sent automatically.</>,
       },
     ],
   },
@@ -71,7 +71,7 @@ const panels = [
     points: [
       {
         title: "Public Technical Artifact Reading",
-        body: <>Check accessible engineering blogs, product changelogs, public GitHub repositories, live product pages, and job descriptions. Filter out generic marketing fluff and boilerplate.</>,
+        body: <>Check public posts, accessible engineering blogs, product changelogs, public GitHub repositories/code, live product pages, and job descriptions. Private repos and paywalled articles are skipped; generic marketing fluff and boilerplate are filtered out.</>,
       },
       {
         title: "3-Tier Opener Selection",
@@ -132,18 +132,18 @@ export function HowItThinks() {
         <div className="mt-6 grid gap-4 rounded-xl border border-line bg-obsidian p-5 sm:p-6">
           <div className="flex items-start gap-3">
             <ShieldCheck size={17} className="mt-0.5 shrink-0 text-emerald" />
-            <p className="text-sm leading-6 text-muted">Only public, accessible pages are read — private repos and paywalled articles are skipped, and every email stays in Gmail Drafts until you send it.</p>
+            <p className="text-sm leading-6 text-muted">JobAuto reads public posts, blogs, changelogs, and public GitHub repos/code before drafting. Private repos and paywalled articles are skipped, and initial emails stay in Gmail Drafts until you send them.</p>
           </div>
           <div className="flex items-start gap-3 border-t border-line pt-4">
             <MousePointer2 size={16} className="mt-0.5 shrink-0 text-amber" />
-            <p className="text-xs leading-5 text-zinc-500">Human review is explicit: initial emails use Gmail Drafts, <code className={codeClass}>/fill</code> stops before Submit, and <code className={codeClass}>/dm-review</code> uses Copy &amp; Open for manual LinkedIn review.</p>
+            <p className="text-xs leading-5 text-zinc-500">Initial emails use Gmail Drafts, <code className={codeClass}>/fill</code> stops before Submit, connection requests send automatically via local Chrome, and <code className={codeClass}>/dm-review</code> holds referral DM drafts for Copy &amp; Open review.</p>
           </div>
           <p className="font-mono text-[10px] leading-5 text-zinc-600">Exact signal weights and eligibility criteria are configuration details; verify them against the buyer&apos;s local jobautomation code.</p>
         </div>
         <div className="mt-5 flex flex-wrap gap-2">
           <Badge className="border-emerald/30 text-emerald"><MailCheck size={11} />Gmail Drafts only</Badge>
           <Badge className="max-w-full whitespace-normal normal-case tracking-normal">Public sources only</Badge>
-          <Badge className="max-w-full whitespace-normal normal-case tracking-normal">You approve before Send</Badge>
+          <Badge className="max-w-full whitespace-normal normal-case tracking-normal">You review emails + DMs</Badge>
         </div>
       </div>
     </section>
