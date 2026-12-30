@@ -13,7 +13,7 @@ export default function TermsPage() {
       </LegalSection>
       <LegalSection title="2. Bring your own keys (BYOK)">
         <p>The product runs locally. You are responsible for creating and safeguarding your Telegram bot, LLM, email-verification, SMTP, and any other third-party API credentials. You are responsible for provider terms, quotas, billing, account security, and compliance with those providers.</p>
-        <p>You must never share your API keys, Telegram tokens, Gmail App Password, SMTP password, resumes, or other credentials with the creator or include them in support requests.</p>
+        <p>You must never share your API keys, Telegram tokens, Gmail App Password, SMTP password, resumes, or other credentials with the product provider or include them in support requests.</p>
       </LegalSection>
       <LegalSection title="3. Outreach, referrals, and legal compliance">
         <p>Initial cold emails are based on public posts, blogs, changelogs, and public GitHub repos/code and are always saved to Gmail Drafts; they are sent only when you review them and press Send yourself. Your resume is attached when requested. The /fill workflow stops before Submit, and referral DM drafts queue in /dm-review without being sent automatically; you click Copy & Open when you are ready.</p>
@@ -23,14 +23,14 @@ export default function TermsPage() {
       </LegalSection>
       <LegalSection title="4. No guaranteed outcomes">
         <p>No interviews, responses, job offers, deliverability, or revenue outcomes are guaranteed. Third-party job boards, Telegram, email providers, LinkedIn, LLM providers, and payment processors may change their APIs, quotas, policies, or availability.</p>
-        <p>The creator is not liable for third-party API changes, provider account restrictions, phone-verification requirements, spam filtering, LinkedIn restrictions, or actions taken by a platform because of your use of the software.</p>
+        <p>The product provider is not liable for third-party API changes, provider account restrictions, phone-verification requirements, spam filtering, LinkedIn restrictions, or actions taken by a platform because of your use of the software.</p>
       </LegalSection>
       <LegalSection title="5. Digital product and support boundaries">
         <p>Access is delivered as a digital download. Setup assistance is provided asynchronously by email for installation failures only. The purchase does not include 1-on-1 debugging calls, custom development, or a guarantee that every third-party integration will work in your environment.</p>
       </LegalSection>
       <LegalSection title="6. Refunds and contact">
         <p>Refund eligibility is limited as described in the <a href="/refund-policy" className="text-amber hover:text-yellow-300">Cancellation & Refund Policy</a>. By purchasing, you acknowledge the digital-delivery and single-user license terms.</p>
-        <p>These terms are provided by {siteConfig.creator}. Contact details are available on the <a href="/contact" className="text-amber hover:text-yellow-300">contact page</a>.</p>
+        <p>These terms are provided by the product provider. Contact details are available on the <a href="/contact" className="text-amber hover:text-yellow-300">contact page</a>.</p>
       </LegalSection>
     </LegalPage>
   );

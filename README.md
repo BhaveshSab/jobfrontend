@@ -57,7 +57,6 @@ Copy `.env.example` and fill only what you need. All values in that file are bla
 | `NEXT_PUBLIC_CHECKOUT_MODE` | `razorpay` or `topmate` |
 | `NEXT_PUBLIC_TOPMATE_URL` | Temporary Topmate checkout URL |
 | `NEXT_PUBLIC_DEMO_VIDEO_URL` | YouTube, Loom, or MP4 demo URL |
-| `NEXT_PUBLIC_SUPPORT_EMAIL` | Public support email |
 | `PRIVATE_UPDATES_INVITE_URL` | Server-only invite rendered after valid paid-order validation |
 | `RELEASE_STORAGE_MODE` | `blob` or `local` (blank defaults to `local`) |
 | `BLOB_STORE_ID` | Optional Blob store ID for Vercel OIDC authentication |

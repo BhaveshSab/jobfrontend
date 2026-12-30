@@ -84,7 +84,7 @@ export default async function SuccessPage({ searchParams }: { searchParams: Prom
               </div>
             </div>
             <Card className="mt-5 p-6 sm:p-7"><QuickstartChecklist /></Card>
-            <p className="mt-6 text-center font-mono text-[10px] leading-5 text-zinc-600">Single-user license · Do not forward this page or download link · Support: {siteConfig.supportEmail}</p>
+            <p className="mt-6 text-center font-mono text-[10px] leading-5 text-zinc-600">Single-user license · Do not forward this page or download link · Support: <Link href="/contact" className="text-amber hover:text-yellow-300">Contact support</Link></p>
           </>
         )}
       </div>

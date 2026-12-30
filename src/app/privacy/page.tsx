@@ -29,7 +29,7 @@ export default function PrivacyPage() {
         <p>The website does not ask for or store your buyer API keys, Telegram tokens, Gmail password, app password, resumes, or local outreach data. It does not run your local job-discovery, Telegram, Chrome, or outreach pipeline.</p>
       </LegalSection>
       <LegalSection title="7. Your choices and contact">
-        <p>You can request recovery of a download link using your purchase email and a one-time code. For questions about stored order information or privacy, contact {siteConfig.creator} through the <a href="/contact" className="text-amber hover:text-yellow-300">contact page</a>.</p>
+        <p>You can request recovery of a download link using your purchase email and a one-time code. For questions about stored order information or privacy, use the <a href="/contact" className="text-amber hover:text-yellow-300">contact page</a>.</p>
         <p>Because payments and tax records may have legal retention requirements, order records may be retained as needed for accounting, fraud prevention, and legal compliance.</p>
       </LegalSection>
     </LegalPage>
