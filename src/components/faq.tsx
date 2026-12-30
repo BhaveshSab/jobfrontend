@@ -30,6 +30,10 @@ export const faqItems = [
     a: "Yes. JobAuto is BYOK: connect your own Telegram bot, LLM, email, and SMTP credentials and keep them in your local environment.",
   },
   {
+    q: "Why pay ₹399 when there are free job-search repos on GitHub?",
+    a: "Free repos handle individual tasks very well: per-JD resume rewriting, Naukri or Wellfound autofill, or free-plan startup email discovery. JobAuto bundles public-source research, multi-verifier checks, reply-safe Gmail Day 4/10 follow-ups, alumni-first referral automation, deterministic multi-resume merging, visible /fill autofill that stops before Submit, and Telegram control in one local Python setup. BYOK keys and an awake laptop are required; no interview outcome is guaranteed.",
+  },
+  {
     q: "What updates are included?",
     a: "Purchasers receive v1.x bugfix updates through the private updates channel.",
   },

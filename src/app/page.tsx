@@ -21,6 +21,7 @@ import { DemoVideo } from "@/components/demo-video";
 import { EmailLinter } from "@/components/email-linter";
 import { Faq } from "@/components/faq";
 import { FeatureBento } from "@/components/feature-bento";
+import { FreeToolsComparison } from "@/components/free-tools-comparison";
 import { FollowupTimeline } from "@/components/followup-timeline";
 import { HowItThinks } from "@/components/how-it-thinks";
 import { LivePricingPill } from "@/components/live-pricing";
@@ -190,6 +191,8 @@ export default function HomePage() {
           <Reveal delay={0.1}><Card className="overflow-hidden bg-obsidian"><div className="flex items-center justify-between border-b border-line px-5 py-3"><span className="font-mono text-[10px] text-zinc-500">local quickstart</span><Badge className="text-[9px]">10 min walkthrough</Badge></div><div className="space-y-5 p-5 font-mono text-[11px] leading-6 sm:p-7"><div className="flex gap-3"><span className="text-amber">01</span><div><p className="text-ink">Unzip & run setup</p><p className="mt-1 break-words text-zinc-500">Windows: setup.bat + start-jobauto-chrome.bat · Mac/Linux: setup.sh</p></div></div><div className="flex gap-3"><span className="text-amber">02</span><div><p className="text-ink">Connect your local accounts</p><p className="mt-1 break-words text-zinc-500">Telegram bot + your own LLM, email verification, and Gmail/SMTP keys</p></div></div><div className="flex gap-3"><span className="text-amber">03</span><div><p className="text-ink">Preview before you send</p><p className="mt-1 break-words text-zinc-500">Run /fill and review referral DM drafts; /fill stops before Submit</p></div></div><div className="rounded-md border border-line bg-surface p-4"><p className="text-zinc-500">JobAuto ready</p><p className="mt-1 text-emerald">✓ Telegram connected · ✓ Gmail Drafts ready · ✓ Auto-connect ready</p></div></div></Card></Reveal>
         </div>
       </section>
+
+      <FreeToolsComparison />
 
       <section id="pricing" className="border-y border-line bg-surface/40">
         <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-28">
